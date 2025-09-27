@@ -1,0 +1,67 @@
+# -----------------------
+# Flutter / Dart
+# -----------------------
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+*.lock
+*.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Generated files
+*.apk
+*.aab
+*.ipa
+*.xcworkspace/
+*.gradle/
+*.keystore
+*.lock
+
+# -----------------------
+# Python / Flask backend
+# -----------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+env/
+venv/
+venv.bak/
+*.sqlite3
+instance/
+*.log
+*.db
+*.egg-info/
+dist/
+build/
+*.py[cod]
+
+# -----------------------
+# ESP8266 / Arduino
+# -----------------------
+*.bin
+*.elf
+*.hex
+*.eep
+*.eep.backup
+*.log
+*.tmp
+*.zip
+*.o
+*.d
+*.map
+
+# -----------------------
+# OS / Misc
+# -----------------------
+.DS_Store
+Thumbs.db
